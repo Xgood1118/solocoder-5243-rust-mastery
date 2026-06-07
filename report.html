@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>高一数学知识点掌握度总报告</title>
+<style>
+body { font-family: 'Microsoft YaHei', sans-serif; margin: 40px; background: #f5f7fa; color: #333; font-size: 18px; }
+h1 { color: #2c3e50; font-size: 36px; border-bottom: 4px solid #3498db; padding-bottom: 15px; }
+h2 { color: #34495e; font-size: 28px; margin-top: 40px; }
+.nav { display: flex; gap: 15px; margin: 30px 0; flex-wrap: wrap; }
+.nav a { padding: 12px 25px; background: #3498db; color: white; text-decoration: none; border-radius: 8px; font-size: 18px; }
+.nav a:hover { background: #2980b9; }
+.summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 30px 0; }
+.class-card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.class-card h3 { margin-top: 0; color: #2c3e50; font-size: 24px; border-bottom: 3px solid #3498db; padding-bottom: 10px; }
+.stat-row { display: flex; justify-content: space-between; padding: 8px 0; }
+.stat-label { color: #7f8c8d; }
+.stat-value { font-weight: bold; color: #2c3e50; }
+.stat-value.warning { color: #e74c3c; }
+</style>
+</head>
+<body>
+<h1>📊 高一数学知识点掌握度总报告</h1>
+<h2>🏫 班级导航</h2>
+<div class="nav">
+<a href="#class-1">1班</a>
+<a href="#class-2">2班</a>
+<a href="#class-3">3班</a>
+<a href="#class-4">4班</a>
+</div>
+<h2>📈 各班级概览</h2>
+<div class="summary-grid">
+<div class="class-card" id="class-1">
+<h3>1班</h3>
+<div class="stat-row"><span class="stat-label">学生人数</span><span class="stat-value">2</span></div>
+<div class="stat-row"><span class="stat-label">平均掌握度</span><span class="stat-value">49.3%</span></div>
+<div class="stat-row"><span class="stat-label">薄弱知识点</span><span class="stat-value ">0</span></div>
+<div class="stat-row"><span class="stat-label">断层学生</span><span class="stat-value ">0</span></div>
+</div>
+<div class="class-card" id="class-2">
+<h3>2班</h3>
+<div class="stat-row"><span class="stat-label">学生人数</span><span class="stat-value">2</span></div>
+<div class="stat-row"><span class="stat-label">平均掌握度</span><span class="stat-value">49.8%</span></div>
+<div class="stat-row"><span class="stat-label">薄弱知识点</span><span class="stat-value ">1</span></div>
+<div class="stat-row"><span class="stat-label">断层学生</span><span class="stat-value ">0</span></div>
+</div>
+<div class="class-card" id="class-3">
+<h3>3班</h3>
+<div class="stat-row"><span class="stat-label">学生人数</span><span class="stat-value">2</span></div>
+<div class="stat-row"><span class="stat-label">平均掌握度</span><span class="stat-value">49.8%</span></div>
+<div class="stat-row"><span class="stat-label">薄弱知识点</span><span class="stat-value ">0</span></div>
+<div class="stat-row"><span class="stat-label">断层学生</span><span class="stat-value ">0</span></div>
+</div>
+<div class="class-card" id="class-4">
+<h3>4班</h3>
+<div class="stat-row"><span class="stat-label">学生人数</span><span class="stat-value">2</span></div>
+<div class="stat-row"><span class="stat-label">平均掌握度</span><span class="stat-value">50.1%</span></div>
+<div class="stat-row"><span class="stat-label">薄弱知识点</span><span class="stat-value ">1</span></div>
+<div class="stat-row"><span class="stat-label">断层学生</span><span class="stat-value ">0</span></div>
+</div>
+</div>
+<div class="section" id="class-1-detail">
+<h1>📊 高一数学知识点掌握度分析报告 - 1班</h1>
+<div class="section">
+<h2>📈 班级概况</h2>
+<div class="summary">
+<div class="summary-card"><div class="number">2</div><div class="label">学生人数</div></div>
+<div class="summary-card"><div class="number">20</div><div class="label">知识点总数</div></div>
+<div class="summary-card"><div class="number">49.3%</div><div class="label">平均掌握度</div></div>
+<div class="summary-card"><div class="number">0</div><div class="label">薄弱知识点</div></div>
+<div class="summary-card"><div class="number">0</div><div class="label">断层学生</div></div>
+</div>
+</div>
+<div class="section">
+<h2>⚠️ 薄弱知识点预警</h2>
+<p>太棒了！没有薄弱知识点。</p>
+</div>
+<div class="section">
+<h2>🚩 断层学生名单</h2>
+<p>没有断层学生。</p>
+</div>
+<div class="section">
+<h2>🎯 学习路径推荐</h2>
+<table>
+<tr><th>学生ID</th><th>推荐学习知识点</th><th>当前掌握度</th><th>推荐理由</th></tr>
+<tr><td>S002</td><td><strong>一元一次方程</strong></td><td>50.9%</td><td class="reason">学完「一元一次方程」之后「一元二次方程」的前置就齐了，现在攻克「一元一次方程」性价比最高</td></tr>
+<tr><td>S001</td><td><strong>实数与运算</strong></td><td>51.2%</td><td class="reason">学完「实数与运算」之后「集合的概念」的前置就齐了，现在攻克「实数与运算」性价比最高</td></tr>
+</table>
+</div>
+<div class="section">
+<h2>📋 各学生掌握详情</h2>
+<div class="student-card">
+<h3>学生 S001</h3>
+<table>
+<tr><th>知识点</th><th>所属章节</th><th>掌握概率</th><th>答题次数</th></tr>
+<tr><td>实数与运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:51.2%"></div></div>51.2%</td><td>3</td></tr>
+<tr><td>函数的概念</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:51.0%"></div></div>51.0%</td><td>2</td></tr>
+<tr><td>一元一次方程</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:51.0%"></div></div>51.0%</td><td>2</td></tr>
+<tr><td>集合的运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.9%"></div></div>50.9%</td><td>2</td></tr>
+<tr><td>指数与指数幂</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.6%"></div></div>50.6%</td><td>1</td></tr>
+<tr><td>集合的概念</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.4%"></div></div>50.4%</td><td>3</td></tr>
+<tr><td>直角三角形边角关系</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>二次函数性质</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数函数</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角恒等变换</td><td>第八章 三角恒等变换</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>任意角与弧度制</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>幂函数</td><td>第六章 幂函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角函数的定义</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数运算</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角函数图像与性质</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数的概念</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>指数函数</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>因式分解</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:49.5%"></div></div>49.5%</td><td>2</td></tr>
+<tr><td>一元二次方程</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:45.5%"></div></div>45.5%</td><td>3</td></tr>
+<tr><td>二次函数图像</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:40.5%"></div></div>40.5%</td><td>2</td></tr>
+</table>
+<div class="recommend"><strong>💡 推荐下一步学习：</strong>实数与运算（为学「集合的概念」打基础）<div class="reason">学完「实数与运算」之后「集合的概念」的前置就齐了，现在攻克「实数与运算」性价比最高</div></div>
+</div>
+<div class="student-card">
+<h3>学生 S002</h3>
+<table>
+<tr><th>知识点</th><th>所属章节</th><th>掌握概率</th><th>答题次数</th></tr>
+<tr><td>一元一次方程</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.9%"></div></div>50.9%</td><td>2</td></tr>
+<tr><td>集合的概念</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.9%"></div></div>50.9%</td><td>2</td></tr>
+<tr><td>函数的概念</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.1%"></div></div>50.1%</td><td>2</td></tr>
+<tr><td>二次函数图像</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>二次函数性质</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>一元二次方程</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角函数图像与性质</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>任意角与弧度制</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>直角三角形边角关系</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>指数与指数幂</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角恒等变换</td><td>第八章 三角恒等变换</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>指数函数</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数运算</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数函数</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数的概念</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>幂函数</td><td>第六章 幂函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角函数的定义</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>实数与运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:49.5%"></div></div>49.5%</td><td>2</td></tr>
+<tr><td>集合的运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:40.5%"></div></div>40.5%</td><td>2</td></tr>
+<tr><td>因式分解</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:40.5%"></div></div>40.5%</td><td>2</td></tr>
+</table>
+<div class="recommend"><strong>💡 推荐下一步学习：</strong>一元一次方程（为学「一元二次方程」打基础）<div class="reason">学完「一元一次方程」之后「一元二次方程」的前置就齐了，现在攻克「一元一次方程」性价比最高</div></div>
+</div>
+</div>
+</div>
+<div class="section" id="class-2-detail">
+<h1>📊 高一数学知识点掌握度分析报告 - 2班</h1>
+<div class="section">
+<h2>📈 班级概况</h2>
+<div class="summary">
+<div class="summary-card"><div class="number">2</div><div class="label">学生人数</div></div>
+<div class="summary-card"><div class="number">20</div><div class="label">知识点总数</div></div>
+<div class="summary-card"><div class="number">49.8%</div><div class="label">平均掌握度</div></div>
+<div class="summary-card"><div class="number">1</div><div class="label">薄弱知识点</div></div>
+<div class="summary-card"><div class="number">0</div><div class="label">断层学生</div></div>
+</div>
+</div>
+<div class="section">
+<h2>⚠️ 薄弱知识点预警</h2>
+<table>
+<tr><th>学生ID</th><th>知识点</th><th>掌握概率</th><th>薄弱前置</th><th>状态</th></tr>
+<tr class="warning"><td>S003</td><td>三角函数的定义</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:36.5%"></div></div>36.5%</td><td>实数与运算、一元一次方程、任意角与弧度制、直角三角形边角关系</td><td></td></tr>
+</table>
+</div>
+<div class="section">
+<h2>🚩 断层学生名单</h2>
+<p>没有断层学生。</p>
+</div>
+<div class="section">
+<h2>🎯 学习路径推荐</h2>
+<table>
+<tr><th>学生ID</th><th>推荐学习知识点</th><th>当前掌握度</th><th>推荐理由</th></tr>
+<tr><td>S003</td><td><strong>一元二次方程</strong></td><td>51.1%</td><td class="reason">学完「一元二次方程」之后「二次函数图像」的前置就齐了，现在攻克「一元二次方程」性价比最高</td></tr>
+<tr><td>S004</td><td><strong>函数的概念</strong></td><td>50.5%</td><td class="reason">学完「函数的概念」之后「指数与指数幂」的前置就齐了，现在攻克「函数的概念」性价比最高</td></tr>
+</table>
+</div>
+<div class="section">
+<h2>📋 各学生掌握详情</h2>
+<div class="student-card">
+<h3>学生 S003</h3>
+<table>
+<tr><th>知识点</th><th>所属章节</th><th>掌握概率</th><th>答题次数</th></tr>
+<tr><td>一元二次方程</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:51.1%"></div></div>51.1%</td><td>2</td></tr>
+<tr><td>直角三角形边角关系</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:51.1%"></div></div>51.1%</td><td>1</td></tr>
+<tr><td>幂函数</td><td>第六章 幂函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.9%"></div></div>50.9%</td><td>1</td></tr>
+<tr><td>对数函数</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.9%"></div></div>50.9%</td><td>1</td></tr>
+<tr><td>对数运算</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.8%"></div></div>50.8%</td><td>1</td></tr>
+<tr><td>指数函数</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.7%"></div></div>50.7%</td><td>1</td></tr>
+<tr><td>指数与指数幂</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.7%"></div></div>50.7%</td><td>1</td></tr>
+<tr><td>二次函数性质</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.7%"></div></div>50.7%</td><td>1</td></tr>
+<tr><td>函数的概念</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>因式分解</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>一元一次方程</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>集合的运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>集合的概念</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.4%"></div></div>50.4%</td><td>1</td></tr>
+<tr><td>实数与运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.4%"></div></div>50.4%</td><td>1</td></tr>
+<tr><td>任意角与弧度制</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.1%"></div></div>50.1%</td><td>2</td></tr>
+<tr><td>对数的概念</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.1%"></div></div>50.1%</td><td>2</td></tr>
+<tr><td>二次函数图像</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.1%"></div></div>50.1%</td><td>2</td></tr>
+<tr><td>三角函数图像与性质</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角恒等变换</td><td>第八章 三角恒等变换</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角函数的定义</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-low" style="width:36.5%"></div></div>36.5%</td><td>3</td></tr>
+</table>
+<div class="recommend"><strong>💡 推荐下一步学习：</strong>一元二次方程（为学「二次函数图像」打基础）<div class="reason">学完「一元二次方程」之后「二次函数图像」的前置就齐了，现在攻克「一元二次方程」性价比最高</div></div>
+</div>
+<div class="student-card">
+<h3>学生 S004</h3>
+<table>
+<tr><th>知识点</th><th>所属章节</th><th>掌握概率</th><th>答题次数</th></tr>
+<tr><td>函数的概念</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>一元一次方程</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>集合的概念</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.4%"></div></div>50.4%</td><td>1</td></tr>
+<tr><td>实数与运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.4%"></div></div>50.4%</td><td>1</td></tr>
+<tr><td>因式分解</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.1%"></div></div>50.1%</td><td>2</td></tr>
+<tr><td>指数与指数幂</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数函数</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>指数函数</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角恒等变换</td><td>第八章 三角恒等变换</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角函数的定义</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>二次函数性质</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数的概念</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角函数图像与性质</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>一元二次方程</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>直角三角形边角关系</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>任意角与弧度制</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数运算</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>二次函数图像</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>幂函数</td><td>第六章 幂函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>集合的运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:45.0%"></div></div>45.0%</td><td>1</td></tr>
+</table>
+<div class="recommend"><strong>💡 推荐下一步学习：</strong>函数的概念（为学「指数与指数幂」打基础）<div class="reason">学完「函数的概念」之后「指数与指数幂」的前置就齐了，现在攻克「函数的概念」性价比最高</div></div>
+</div>
+</div>
+</div>
+<div class="section" id="class-3-detail">
+<h1>📊 高一数学知识点掌握度分析报告 - 3班</h1>
+<div class="section">
+<h2>📈 班级概况</h2>
+<div class="summary">
+<div class="summary-card"><div class="number">2</div><div class="label">学生人数</div></div>
+<div class="summary-card"><div class="number">20</div><div class="label">知识点总数</div></div>
+<div class="summary-card"><div class="number">49.8%</div><div class="label">平均掌握度</div></div>
+<div class="summary-card"><div class="number">0</div><div class="label">薄弱知识点</div></div>
+<div class="summary-card"><div class="number">0</div><div class="label">断层学生</div></div>
+</div>
+</div>
+<div class="section">
+<h2>⚠️ 薄弱知识点预警</h2>
+<p>太棒了！没有薄弱知识点。</p>
+</div>
+<div class="section">
+<h2>🚩 断层学生名单</h2>
+<p>没有断层学生。</p>
+</div>
+<div class="section">
+<h2>🎯 学习路径推荐</h2>
+<table>
+<tr><th>学生ID</th><th>推荐学习知识点</th><th>当前掌握度</th><th>推荐理由</th></tr>
+<tr><td>S005</td><td><strong>一元一次方程</strong></td><td>50.9%</td><td class="reason">学完「一元一次方程」之后「一元二次方程」的前置就齐了，现在攻克「一元一次方程」性价比最高</td></tr>
+<tr><td>S006</td><td><strong>因式分解</strong></td><td>50.0%</td><td class="reason">学完「因式分解」之后「一元二次方程」的前置就齐了，现在攻克「因式分解」性价比最高</td></tr>
+</table>
+</div>
+<div class="section">
+<h2>📋 各学生掌握详情</h2>
+<div class="student-card">
+<h3>学生 S005</h3>
+<table>
+<tr><th>知识点</th><th>所属章节</th><th>掌握概率</th><th>答题次数</th></tr>
+<tr><td>一元一次方程</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.9%"></div></div>50.9%</td><td>2</td></tr>
+<tr><td>实数与运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.8%"></div></div>50.8%</td><td>2</td></tr>
+<tr><td>三角函数的定义</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.8%"></div></div>50.8%</td><td>1</td></tr>
+<tr><td>直角三角形边角关系</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.7%"></div></div>50.7%</td><td>1</td></tr>
+<tr><td>任意角与弧度制</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.7%"></div></div>50.7%</td><td>1</td></tr>
+<tr><td>幂函数</td><td>第六章 幂函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.7%"></div></div>50.7%</td><td>1</td></tr>
+<tr><td>对数函数</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.7%"></div></div>50.7%</td><td>1</td></tr>
+<tr><td>对数运算</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.7%"></div></div>50.7%</td><td>1</td></tr>
+<tr><td>对数的概念</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.6%"></div></div>50.6%</td><td>1</td></tr>
+<tr><td>指数函数</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.6%"></div></div>50.6%</td><td>1</td></tr>
+<tr><td>指数与指数幂</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.6%"></div></div>50.6%</td><td>1</td></tr>
+<tr><td>二次函数性质</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.6%"></div></div>50.6%</td><td>1</td></tr>
+<tr><td>二次函数图像</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.6%"></div></div>50.6%</td><td>1</td></tr>
+<tr><td>一元二次方程</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>函数的概念</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>因式分解</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>集合的运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>集合的概念</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>三角恒等变换</td><td>第八章 三角恒等变换</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.1%"></div></div>50.1%</td><td>2</td></tr>
+<tr><td>三角函数图像与性质</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.1%"></div></div>50.1%</td><td>2</td></tr>
+</table>
+<div class="recommend"><strong>💡 推荐下一步学习：</strong>一元一次方程（为学「一元二次方程」打基础）<div class="reason">学完「一元一次方程」之后「一元二次方程」的前置就齐了，现在攻克「一元一次方程」性价比最高</div></div>
+</div>
+<div class="student-card">
+<h3>学生 S006</h3>
+<table>
+<tr><th>知识点</th><th>所属章节</th><th>掌握概率</th><th>答题次数</th></tr>
+<tr><td>一元二次方程</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>幂函数</td><td>第六章 幂函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>直角三角形边角关系</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数的概念</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角函数图像与性质</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>任意角与弧度制</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>函数的概念</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>二次函数性质</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>指数与指数幂</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角函数的定义</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>二次函数图像</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>因式分解</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>集合的运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数运算</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数函数</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角恒等变换</td><td>第八章 三角恒等变换</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>指数函数</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>实数与运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:46.5%"></div></div>46.5%</td><td>3</td></tr>
+<tr><td>一元一次方程</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:45.0%"></div></div>45.0%</td><td>1</td></tr>
+<tr><td>集合的概念</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:40.5%"></div></div>40.5%</td><td>2</td></tr>
+</table>
+<div class="recommend"><strong>💡 推荐下一步学习：</strong>因式分解（为学「一元二次方程」打基础）<div class="reason">学完「因式分解」之后「一元二次方程」的前置就齐了，现在攻克「因式分解」性价比最高</div></div>
+</div>
+</div>
+</div>
+<div class="section" id="class-4-detail">
+<h1>📊 高一数学知识点掌握度分析报告 - 4班</h1>
+<div class="section">
+<h2>📈 班级概况</h2>
+<div class="summary">
+<div class="summary-card"><div class="number">2</div><div class="label">学生人数</div></div>
+<div class="summary-card"><div class="number">20</div><div class="label">知识点总数</div></div>
+<div class="summary-card"><div class="number">50.1%</div><div class="label">平均掌握度</div></div>
+<div class="summary-card"><div class="number">1</div><div class="label">薄弱知识点</div></div>
+<div class="summary-card"><div class="number">0</div><div class="label">断层学生</div></div>
+</div>
+</div>
+<div class="section">
+<h2>⚠️ 薄弱知识点预警</h2>
+<table>
+<tr><th>学生ID</th><th>知识点</th><th>掌握概率</th><th>薄弱前置</th><th>状态</th></tr>
+<tr class="warning"><td>S007</td><td>指数与指数幂</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:36.5%"></div></div>36.5%</td><td>实数与运算、集合的概念、集合的运算、一元一次方程、函数的概念</td><td></td></tr>
+</table>
+</div>
+<div class="section">
+<h2>🚩 断层学生名单</h2>
+<p>没有断层学生。</p>
+</div>
+<div class="section">
+<h2>🎯 学习路径推荐</h2>
+<table>
+<tr><th>学生ID</th><th>推荐学习知识点</th><th>当前掌握度</th><th>推荐理由</th></tr>
+<tr><td>S008</td><td><strong>三角函数的定义</strong></td><td>51.1%</td><td class="reason">学完「三角函数的定义」之后「三角函数图像与性质」的前置就齐了，现在攻克「三角函数的定义」性价比最高</td></tr>
+<tr><td>S007</td><td><strong>二次函数图像</strong></td><td>50.6%</td><td class="reason">学完「二次函数图像」之后「二次函数性质」的前置就齐了，现在攻克「二次函数图像」性价比最高</td></tr>
+</table>
+</div>
+<div class="section">
+<h2>📋 各学生掌握详情</h2>
+<div class="student-card">
+<h3>学生 S007</h3>
+<table>
+<tr><th>知识点</th><th>所属章节</th><th>掌握概率</th><th>答题次数</th></tr>
+<tr><td>二次函数性质</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.6%"></div></div>50.6%</td><td>1</td></tr>
+<tr><td>二次函数图像</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.6%"></div></div>50.6%</td><td>1</td></tr>
+<tr><td>一元二次方程</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.6%"></div></div>50.6%</td><td>1</td></tr>
+<tr><td>函数的概念</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>因式分解</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>一元一次方程</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>集合的运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>集合的概念</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.4%"></div></div>50.4%</td><td>1</td></tr>
+<tr><td>实数与运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.4%"></div></div>50.4%</td><td>1</td></tr>
+<tr><td>任意角与弧度制</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数运算</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数函数</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角函数的定义</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>直角三角形边角关系</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角恒等变换</td><td>第八章 三角恒等变换</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>三角函数图像与性质</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>指数函数</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>幂函数</td><td>第六章 幂函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>对数的概念</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.0%"></div></div>50.0%</td><td>0</td></tr>
+<tr><td>指数与指数幂</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-low" style="width:36.5%"></div></div>36.5%</td><td>3</td></tr>
+</table>
+<div class="recommend"><strong>💡 推荐下一步学习：</strong>二次函数图像（为学「二次函数性质」打基础）<div class="reason">学完「二次函数图像」之后「二次函数性质」的前置就齐了，现在攻克「二次函数图像」性价比最高</div></div>
+</div>
+<div class="student-card">
+<h3>学生 S008</h3>
+<table>
+<tr><th>知识点</th><th>所属章节</th><th>掌握概率</th><th>答题次数</th></tr>
+<tr><td>三角恒等变换</td><td>第八章 三角恒等变换</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:51.2%"></div></div>51.2%</td><td>1</td></tr>
+<tr><td>三角函数图像与性质</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:51.1%"></div></div>51.1%</td><td>1</td></tr>
+<tr><td>三角函数的定义</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:51.1%"></div></div>51.1%</td><td>1</td></tr>
+<tr><td>直角三角形边角关系</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:51.0%"></div></div>51.0%</td><td>1</td></tr>
+<tr><td>任意角与弧度制</td><td>第七章 三角函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:51.0%"></div></div>51.0%</td><td>1</td></tr>
+<tr><td>幂函数</td><td>第六章 幂函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.9%"></div></div>50.9%</td><td>1</td></tr>
+<tr><td>对数运算</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.8%"></div></div>50.8%</td><td>1</td></tr>
+<tr><td>对数的概念</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.7%"></div></div>50.7%</td><td>1</td></tr>
+<tr><td>指数函数</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.7%"></div></div>50.7%</td><td>1</td></tr>
+<tr><td>指数与指数幂</td><td>第四章 指数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.7%"></div></div>50.7%</td><td>1</td></tr>
+<tr><td>二次函数性质</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.6%"></div></div>50.6%</td><td>1</td></tr>
+<tr><td>二次函数图像</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.6%"></div></div>50.6%</td><td>1</td></tr>
+<tr><td>一元二次方程</td><td>第三章 二次函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.6%"></div></div>50.6%</td><td>1</td></tr>
+<tr><td>函数的概念</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>因式分解</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>一元一次方程</td><td>第二章 函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>集合的运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.5%"></div></div>50.5%</td><td>1</td></tr>
+<tr><td>集合的概念</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.4%"></div></div>50.4%</td><td>1</td></tr>
+<tr><td>实数与运算</td><td>第一章 集合与函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.4%"></div></div>50.4%</td><td>1</td></tr>
+<tr><td>对数函数</td><td>第五章 对数函数</td><td><div class="prob-bar"><div class="prob-fill prob-medium" style="width:50.1%"></div></div>50.1%</td><td>2</td></tr>
+</table>
+<div class="recommend"><strong>💡 推荐下一步学习：</strong>三角函数的定义（为学「三角函数图像与性质」打基础）<div class="reason">学完「三角函数的定义」之后「三角函数图像与性质」的前置就齐了，现在攻克「三角函数的定义」性价比最高</div></div>
+</div>
+</div>
+</div>
+</body>
+</html>

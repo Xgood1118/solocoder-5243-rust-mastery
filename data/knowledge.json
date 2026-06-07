@@ -1,0 +1,22 @@
+[
+  {"id": "k001", "name": "实数与运算", "chapter": "第一章 集合与函数", "prerequisites": []},
+  {"id": "k002", "name": "集合的概念", "chapter": "第一章 集合与函数", "prerequisites": ["k001"]},
+  {"id": "k003", "name": "集合的运算", "chapter": "第一章 集合与函数", "prerequisites": ["k002"]},
+  {"id": "k004", "name": "一元一次方程", "chapter": "第二章 函数", "prerequisites": ["k001"]},
+  {"id": "k005", "name": "因式分解", "chapter": "第二章 函数", "prerequisites": ["k004"]},
+  {"id": "k006", "name": "函数的概念", "chapter": "第二章 函数", "prerequisites": ["k003", "k004"]},
+  {"id": "k007", "name": "一元二次方程", "chapter": "第三章 二次函数", "prerequisites": ["k005", "k004"]},
+  {"id": "k008", "name": "二次函数图像", "chapter": "第三章 二次函数", "prerequisites": ["k007", "k006"]},
+  {"id": "k009", "name": "二次函数性质", "chapter": "第三章 二次函数", "prerequisites": ["k008"]},
+  {"id": "k010", "name": "指数与指数幂", "chapter": "第四章 指数函数", "prerequisites": ["k006"]},
+  {"id": "k011", "name": "指数函数", "chapter": "第四章 指数函数", "prerequisites": ["k010", "k006"]},
+  {"id": "k012", "name": "对数的概念", "chapter": "第五章 对数函数", "prerequisites": ["k011"]},
+  {"id": "k013", "name": "对数运算", "chapter": "第五章 对数函数", "prerequisites": ["k012"]},
+  {"id": "k014", "name": "对数函数", "chapter": "第五章 对数函数", "prerequisites": ["k013", "k006"]},
+  {"id": "k015", "name": "幂函数", "chapter": "第六章 幂函数", "prerequisites": ["k006"]},
+  {"id": "k016", "name": "任意角与弧度制", "chapter": "第七章 三角函数", "prerequisites": ["k001"]},
+  {"id": "k017", "name": "直角三角形边角关系", "chapter": "第七章 三角函数", "prerequisites": ["k004"]},
+  {"id": "k018", "name": "三角函数的定义", "chapter": "第七章 三角函数", "prerequisites": ["k016", "k017"]},
+  {"id": "k019", "name": "三角函数图像与性质", "chapter": "第七章 三角函数", "prerequisites": ["k018", "k006"]},
+  {"id": "k020", "name": "三角恒等变换", "chapter": "第八章 三角恒等变换", "prerequisites": ["k018"]}
+]
